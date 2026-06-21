@@ -1,0 +1,11 @@
+================================================
+         OFFICIAL SYSTEM PAYROLL REPORT         
+================================================
+ID       | Name            | Type         | Net Pay   
+------------------------------------------------
+EMP-101  | Sagar Gurung    | Full-Time    | $  5,950.00
+CON-502  | Dilip Thapa     | Contractor   | $  7,200.00
+EMP-102  | Asmita Bandari  | Full-Time    | $  6,700.00
+CON-503  | Sandeep Magar   | Contractor   | $  6,375.00
+------------------------------------------------
+TOTAL DISBURSED PAYROLL CAPITAL: $26,225.00
